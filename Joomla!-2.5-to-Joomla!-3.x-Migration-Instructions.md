@@ -1,4 +1,4 @@
-## Joomla! 2.5 to Joomla! 3.x (Non-Responsive) Migration Instructions
+### Joomla! 2.5 to Joomla! 3.x (Non-Responsive) Migration Instructions
 
 1.	Create a folder for the site.
 2.	Create a database for the site.
